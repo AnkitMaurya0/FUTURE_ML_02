@@ -34,8 +34,3 @@ The data is in .xlsx format with the following features:
 
 
 
-#### Application Input Interface
-![app_index](end_to_end_deployment/static/img/churn.jpg)
-
-#### Application Results Interface
-![app_results](end_to_end_deployment/static/img/churn.jpg)
